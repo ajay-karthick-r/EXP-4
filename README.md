@@ -2,7 +2,7 @@
 
 | **Name:** |Ajay Karthick R | **Reg. No.:** |212225230007 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | 26OD2248 |
+| **Date:** |10-11-26 | **Batch / Section:** | 26OD2248 |
 
 ---
 
